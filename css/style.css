@@ -125,16 +125,44 @@ a {
   justify-content: center;
   width: 42px;
   height: 42px;
-  background: var(--pill-bg);
+  position: relative;
+  background:
+    linear-gradient(135deg, rgba(42, 49, 38, 0.1) 0%, rgba(42, 49, 38, 0.04) 16%, rgba(255, 255, 255, 0) 44%),
+    radial-gradient(circle at 35% 35%, rgba(250, 248, 239, 0.96) 0%, rgba(234, 239, 223, 0.92) 62%, rgba(214, 223, 201, 0.95) 100%);
   border-radius: 50%;
   flex-shrink: 0;
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.95),
+    inset -1px -1px 0 rgba(177, 190, 165, 0.85),
+    0 2px 6px rgba(88, 97, 73, 0.12);
+}
+
+.btn__icon::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border-top: 1px solid rgba(255, 255, 255, 0.9);
+  border-left: 1px solid rgba(255, 255, 255, 0.82);
+  border-right: 1px solid rgba(186, 197, 173, 0.72);
+  border-bottom: 1px solid rgba(171, 183, 159, 0.82);
+  pointer-events: none;
+}
+
+.btn__icon::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 40% 41%, transparent 69%, rgba(255, 255, 255, 0.98) 72%, rgba(255, 255, 255, 0.98) 74%, transparent 77%),
+    radial-gradient(circle at 75% 72%, transparent 45%, rgba(145, 168, 135, 0.52) 72%, rgba(145, 168, 135, 0.52) 74%, transparent 77%);
+  pointer-events: none;
 }
 
 .btn--appointment .btn__icon {
   width: 41px;
   height: 41px;
-  background: rgba(240, 238, 224, 0.54);
-  border: 1px solid rgba(255, 255, 255, 0.55);
 }
 
 .promise {
@@ -326,8 +354,6 @@ a {
 .catalogue .btn--primary.btn--wide .btn__icon {
   width: 44px;
   height: 44px;
-  background: rgba(240, 238, 224, 0.54);
-  border: 1px solid rgba(255, 255, 255, 0.55);
 }
 
 .catalogue .btn--primary.btn--wide .btn__icon svg {
@@ -495,7 +521,20 @@ a {
 }
 
 .appointment {
+  position: relative;
   padding: 0 154px 80px;
+  overflow: visible;
+}
+
+.appointment__flower {
+  position: absolute;
+  left: -17%;
+  top: -54px;
+  width: 319px;
+  transform: rotate(39deg);
+  transform: scaleX(-1);
+  z-index: 3;
+  pointer-events: none;
 }
 
 .appointment__bg {
@@ -576,7 +615,19 @@ a {
   opacity: 1;
   transform: translateY(0);
 }
-
+@media (max-width: 1600px) 
+{
+  .appointment__flower {
+    left: -7%;
+  }
+}
+@media (max-width: 1400px) 
+{
+  .appointment__flower {
+    left: -4%;
+    width: 287px;
+  }
+}
 @media (max-width: 1200px) {
   .catalogue__inner {
     flex-direction: column;
@@ -749,6 +800,12 @@ a {
 
   .appointment {
     padding-bottom: 40px;
+  }
+
+  .appointment__flower {
+    width: 148px;
+    left: -8px;
+    top: -18px;
   }
 
   .appointment__bg > img {
@@ -1046,13 +1103,16 @@ a {
     }
 
     .reels__cta--mobile {
-      min-width: 118px;
       height: 30px;
       margin-top: 6px;
     }
 
     .reels__cta--mobile span{
       font-size:8px;
+    }
+
+    .reels__cta--mobile .btn__icon {
+      display: none;
     }
 
     .btn--ghost .btn__icon {
@@ -1080,6 +1140,12 @@ a {
         left: 54.8%;
         width: 40.5%;
         max-width: 156px;
+    }
+    .appointment__flower {
+        width: 162px;
+        left: -69px;
+        top: -56px;
+        transform: rotate(45deg);
     }
     .appointment__logo
     {

@@ -6,7 +6,7 @@
   <title>Sugandha | Tanishq Collection</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Kurale&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Italiana&family=Kurale&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -14,6 +14,43 @@
     <section class="promise section-animate">
       <div class="promise__banner">
         <img src="assets/images/promise-bg-37a7e9.png" alt="" class="promise__bg" aria-hidden="true">
+        <div class="promise__mobile" aria-label="The Tanishq Promise highlights">
+          <div class="promise__mobile-title">The Tanishq Promise</div>
+          <button class="promise__nav promise__nav--prev" type="button" aria-label="Previous promise items">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M7.5 2.25L3.75 6l3.75 3.75" stroke="#404040" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="promise__mobile-viewport">
+            <div class="promise__mobile-track">
+              <div class="promise__mobile-item">
+                <img src="assets/images/promise-icon-1-3a4263.png" alt="">
+                <p>Carefully selected natural uncut diamonds</p>
+              </div>
+              <div class="promise__mobile-item">
+                <img src="assets/images/promise-icon-2-660e95.png" alt="">
+                <p>Crafted in 18K gold</p>
+              </div>
+              <div class="promise__mobile-item">
+                <img src="assets/images/promise-icon-3-76f17f.png" alt="">
+                <p>One of a kind making every piece naturally unique</p>
+              </div>
+              <div class="promise__mobile-item">
+                <img src="assets/images/promise-icon-4-6bf99e.png" alt="">
+                <p>Trusted Tanishq craftsmanship</p>
+              </div>
+              <div class="promise__mobile-item">
+                <img src="assets/images/promise-icon-5-d2dba5.png" alt="">
+                <p>Transparent pricing</p>
+              </div>
+              <div class="promise__mobile-item">
+                <img src="assets/images/promise-icon-6-4482e1.png" alt="">
+                <p>100% exchange value on uncut diamond stone value</p>
+              </div>
+            </div>
+          </div>
+          <button class="promise__nav promise__nav--next" type="button" aria-label="Next promise items">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 2.25L8.25 6 4.5 9.75" stroke="#404040" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
         <h2 class="promise__title"><em>The Tanishq Promise</em></h2>
         <div class="promise__features">
           <div class="promise__feature">
@@ -57,7 +94,7 @@
           <a href="#" class="btn btn--primary btn--wide">
             <span>Download the Catalogue</span>
             <span class="btn__icon">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v8M5 8l3 3 3-3M3 13h10" stroke="#404040" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="#404040" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
           </a>
         </div>
@@ -70,7 +107,13 @@
       <div class="reels__panel">
         <div class="reels__video-wrap">
           <div class="reels__video-card">
-            <img src="assets/images/video-card-808ae5.png" alt="Reel preview">
+            <img src="assets/images/reel-thumbnail-1.png" alt="Reel preview">
+            <video
+              class="inline-video"
+              playsinline
+              preload="none"
+              data-video-src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+            ></video>
             <button class="play-btn" aria-label="Play video">
               <svg width="11" height="14" viewBox="0 0 11 14" fill="none"><path d="M1 1l9 6-9 6V1z" fill="#fff"/></svg>
             </button>
@@ -97,10 +140,18 @@
     </section>
 
     <section class="footer-banner section-animate">
-      <img src="assets/images/footer-banner-213d3d.png" alt="Sugandha Collection">
-      <button class="play-btn play-btn--banner" aria-label="Play video">
-        <svg width="11" height="14" viewBox="0 0 11 14" fill="none"><path d="M1 1l9 6-9 6V1z" fill="#fff"/></svg>
-      </button>
+      <div class="footer-banner__media">
+        <img src="assets/images/footer-banner-213d3d.png" alt="Sugandha Collection">
+        <video
+          class="inline-video inline-video--banner"
+          playsinline
+          preload="none"
+          data-video-src="https://www.w3schools.com/html/mov_bbb.mp4"
+        ></video>
+        <button class="play-btn play-btn--banner" aria-label="Play video">
+          <svg width="11" height="14" viewBox="0 0 11 14" fill="none"><path d="M1 1l9 6-9 6V1z" fill="#fff"/></svg>
+        </button>
+      </div>
     </section>
 
     <section class="appointment section-animate">

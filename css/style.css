@@ -1,0 +1,787 @@
+﻿:root {
+  --bg-cream: #fffdf6;
+  --text-black: #000000;
+  --text-gray: #404040;
+  --green-dark: #324327;
+  --green-btn-border: rgba(62, 127, 67, 0.2);
+  --green-panel-light: rgba(155, 181, 152, 0.08);
+  --pill-bg: rgba(240, 238, 224, 0.2);
+  --glow-blue: rgba(233, 250, 255, 0.59);
+  --font-plex: 'IBM Plex Sans', sans-serif;
+  --font-fraunces: 'Fraunces', serif;
+  --font-kurale: 'Kurale', serif;
+  --max-width: 1440px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-plex);
+  background: var(--bg-cream);
+  color: var(--text-black);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  background: var(--bg-cream);
+  position: relative;
+}
+
+.petals {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+  width: 657px;
+  height: 400px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.petal {
+  position: absolute;
+  background: url('../assets/images/petal-1-2a988c.png') center/contain no-repeat;
+  opacity: 0.85;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-kurale);
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.28;
+  color: var(--text-gray);
+  cursor: pointer;
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn--primary {
+  background: var(--green-btn-border);
+  border: 0.8px solid var(--green-btn-border);
+  border-radius: 81px;
+  padding: 24px 35px 24px 24px;
+}
+
+.btn--primary.btn--wide {
+  padding: 25px 32px 25px 24px;
+  min-width: 298px;
+}
+
+.btn--ghost {
+  background: rgba(62, 127, 67, 0.2);
+  border: 1px solid rgba(62, 127, 67, 0.12);
+  border-radius: 81.02px;
+  padding: 13px 12px 13px 23px;
+  min-width: 268.39px;
+  min-height: 74.95px;
+  justify-content: space-between;
+  box-shadow: inset 0 2px 8px rgba(61, 69, 57, 0.13);
+}
+
+.btn--appointment {
+  background: rgba(62, 127, 67, 0.2);
+  border: 1px solid rgba(62, 127, 67, 0.12);
+  border-radius: 65px;
+  padding: 10px 11px 10px 26px;
+  font-size: 16px;
+  box-shadow: 0 4px 8px 6px rgba(54, 71, 45, 0.11), inset 0 2px 8px rgba(61, 69, 57, 0.13);
+  min-width: 240px;
+  justify-content: space-between;
+}
+
+.btn__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background: var(--pill-bg);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.btn--appointment .btn__icon {
+  width: 41px;
+  height: 41px;
+  background: rgba(240, 238, 224, 0.54);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.promise {
+  padding: 40px 76px 80px;
+}
+
+.promise__banner {
+  position: relative;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  min-height: 256px;
+  padding: 19px 41px 30px;
+}
+
+.promise__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.promise__title {
+  position: relative;
+  z-index: 2;
+  font-family: var(--font-fraunces);
+  font-weight: 300;
+  font-style: italic;
+  font-size: 32px;
+  line-height: 48px;
+  letter-spacing: 0.0039em;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.promise__features {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding-top: 52px;
+}
+
+.promise__feature {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  max-width: 220px;
+}
+
+.promise__feature img {
+  height: 89px;
+  width: auto;
+  object-fit: contain;
+}
+
+.promise__feature p {
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 17px;
+  letter-spacing: 0.0084em;
+}
+
+.promise__feature:nth-child(1) p,
+.promise__feature:nth-child(6) p {
+  font-style: italic;
+}
+
+.promise__disclaimer {
+  position: relative;
+  z-index: 2;
+  text-align: right;
+  font-weight: 300;
+  font-style: italic;
+  font-size: 10px;
+  line-height: 17px;
+  letter-spacing: 0.0126em;
+  margin-top: 16px;
+  padding-right: 20px;
+}
+
+.catalogue {
+  position: relative;
+  padding: 80px 54px 120px;
+  overflow: hidden;
+}
+
+.catalogue__glow {
+  position: absolute;
+  left: 157px;
+  top: 44px;
+  width: 634px;
+  height: 636px;
+  background: var(--glow-blue);
+  border-radius: 50%;
+  filter: blur(100px);
+  pointer-events: none;
+}
+
+.catalogue__inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.catalogue__cover img {
+  max-width: 737px;
+  width: 100%;
+  border-radius: 12px;
+}
+
+.catalogue__title {
+  font-family: var(--font-fraunces);
+  font-weight: 300;
+  font-style: italic;
+  font-size: 54px;
+  line-height: 46px;
+  color: var(--green-dark);
+  margin-bottom: 36px;
+}
+
+.catalogue__text {
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 25px;
+  color: var(--green-dark);
+  margin-bottom: 36px;
+  max-width: 503px;
+}
+
+.reels {
+  position: relative;
+  padding: 80px 42px 120px;
+  overflow: hidden;
+}
+
+.reels__glow {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 634px;
+  height: 636px;
+  background: var(--glow-blue);
+  border-radius: 50%;
+  filter: blur(100px);
+  pointer-events: none;
+}
+
+.reels__panel {
+  position: relative;
+  z-index: 2;
+  background: var(--green-panel-light);
+  border-radius: 25px;
+  padding: 50px 238px;
+  display: flex;
+  align-items: center;
+  gap: 135px;
+  min-height: 691px;
+}
+
+.reels__video-wrap {
+  flex-shrink: 0;
+}
+
+.reels__video-card {
+  position: relative;
+  width: 337px;
+  border: 1px solid #e2b579;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 40px 80px -15px rgba(28, 28, 25, 0.15), 0 0 0 1px rgba(111, 82, 18, 0.1);
+}
+
+.reels__video-card img {
+  width: 100%;
+}
+
+.reels__badge {
+  display: inline-block;
+  background: var(--green-btn-border);
+  padding: 4px 12px;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0.1714em;
+  text-transform: uppercase;
+  margin-bottom: 9px;
+}
+
+.reels__title {
+  font-family: var(--font-fraunces);
+  font-weight: 300;
+  font-size: 54px;
+  line-height: 72px;
+  margin-bottom: 16px;
+}
+
+.reels__text {
+  font-weight: 300;
+  font-size: 20px;
+  letter-spacing: 0.013em;
+  margin-bottom: 12px;
+}
+
+.reels__cta {
+  align-self: flex-start;
+}
+
+.reels__cta--mobile {
+  display: none;
+}
+
+.play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.play-btn:hover {
+  transform: translate(-50%, -50%) scale(1.08);
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.footer-banner {
+  position: relative;
+  padding: 0 76px;
+  margin-bottom: 40px;
+}
+
+.footer-banner img {
+  width: 100%;
+  border-radius: 18px;
+}
+
+.play-btn--banner {
+  top: 50%;
+  bottom: auto;
+  transform: translate(-50%, -50%);
+}
+
+.play-btn--banner:hover {
+  transform: translate(-50%, -50%) scale(1.08);
+}
+
+.appointment {
+  padding: 0 154px 80px;
+}
+
+.appointment__bg {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  container-type: inline-size;
+  aspect-ratio: 1448 / 1086;
+}
+
+.appointment__bg > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.appointment__overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.appointment__sheet {
+  inset: 0;
+  position: absolute;
+}
+
+.appointment__content {
+  position: absolute;
+  top: 18.5%;
+  left: 54%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: min(46%, 420px);
+  transform: translateX(-50%) rotate(13.65deg);
+  transform-origin: center;
+  pointer-events: auto;
+}
+
+.appointment__logo {
+  width: 108px;
+  margin-bottom: 8px;
+  transform: rotate(-12.35deg);
+}
+
+.appointment__tagline {
+  font-family: var(--font-fraunces);
+  font-size: 19.36px;
+  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  background: linear-gradient(168deg, #710b15 0%, #b41323 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 10px;
+}
+
+.appointment__desc {
+  font-family: var(--font-fraunces);
+  font-weight: 300;
+  font-size: 12.91px;
+  line-height: 1.54;
+  letter-spacing: -0.002em;
+  max-width: 401px;
+  margin-bottom: 22px;
+  color: #232323;
+}
+
+.section-animate {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.section-animate.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 1200px) {
+  .catalogue__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .catalogue__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .promise__features {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .reels__panel {
+    flex-direction: column;
+    padding: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .promise,
+  .catalogue,
+  .reels,
+  .appointment,
+  .footer-banner {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .promise {
+    padding-top: 24px;
+  }
+
+  .catalogue__title,
+  .reels__title {
+    font-size: 36px;
+    line-height: 1.2;
+  }
+
+  .reels {
+    padding-top: 36px;
+    padding-bottom: 56px;
+  }
+
+  .reels__glow {
+    width: 360px;
+    height: 360px;
+    left: 50%;
+    top: 60px;
+    transform: translateX(-50%);
+    filter: blur(80px);
+  }
+
+  .reels__panel {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-height: auto;
+    padding: 22px 12px 26px;
+    border-radius: 22px;
+    background: rgba(150, 163, 126, 0.2);
+    box-shadow: 0 10px 26px rgba(76, 84, 60, 0.12), inset 0 2px 8px rgba(255, 255, 255, 0.55);
+  }
+
+  .reels__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    order: 1;
+  }
+
+  .reels__video-wrap {
+    order: 2;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .reels__cta {
+    display: none;
+  }
+
+  .reels__cta--mobile {
+    display: inline-flex;
+    order: 3;
+    align-self: center;
+    margin-top: 8px;
+  }
+
+  .reels__badge {
+    margin-bottom: 8px;
+    padding: 3px 10px;
+    font-size: 8px;
+    line-height: 1.2;
+    letter-spacing: 0.22em;
+  }
+
+  .reels__title {
+    font-size: 20px;
+    line-height: 1.05;
+    margin-bottom: 8px;
+  }
+
+  .reels__text {
+    font-size: 10px;
+    line-height: 1.3;
+    margin-bottom: 10px;
+  }
+
+  .reels__video-card {
+    width: min(100%, 278px);
+    border-radius: 20px;
+    border-color: rgba(226, 181, 121, 0.45);
+    box-shadow: 0 16px 32px -20px rgba(28, 28, 25, 0.3), 0 0 0 1px rgba(111, 82, 18, 0.08);
+  }
+
+  .reels__video-card img {
+    aspect-ratio: 278 / 388;
+    object-fit: cover;
+  }
+
+  .reels .play-btn {
+    display: none;
+  }
+
+  .btn--ghost {
+    min-width: 122px;
+    min-height: 24px;
+    padding: 3px 4px 3px 14px;
+    border-radius: 999px;
+    font-size: 6px;
+    box-shadow: inset 0 1px 4px rgba(61, 69, 57, 0.12);
+  }
+
+  .btn--ghost .btn__icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .btn--ghost .btn__icon svg {
+    width: 7px;
+    height: 7px;
+  }
+
+  .appointment {
+    padding-bottom: 40px;
+  }
+
+  .appointment__bg > img {
+    height: 100%;
+  }
+
+  .appointment__overlay {
+    pointer-events: none;
+  }
+
+  .appointment__sheet {
+    inset: 0;
+  }
+
+  .appointment__content {
+    top: 22.2%;
+    left: 53.8%;
+    width: 40.5%;
+    max-width: 156px;
+  }
+
+  .appointment__logo {
+    width: clamp(34px, 9vw, 38px);
+    margin-bottom: 4px;
+  }
+
+  .appointment__tagline {
+    font-size: clamp(9px, 2.25vw, 10px);
+    line-height: 1.2;
+    margin-bottom: 5px;
+  }
+
+  .appointment__desc {
+    font-size: clamp(6px, 1.55vw, 6.75px);
+    line-height: 1.45;
+    letter-spacing: -0.02em;
+    max-width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .btn--appointment {
+    min-width: clamp(96px, 25vw, 106px);
+    min-height: 24px;
+    padding: 3px 4px 3px 11px;
+    border-radius: 999px;
+    font-size: clamp(6px, 1.6vw, 7px);
+    line-height: 1.2;
+    box-shadow: 0 1.38px 2.76px 2.07px rgba(54, 71, 45, 0.11), inset 0 0.69px 2.76px rgba(61, 69, 57, 0.13);
+  }
+
+  .btn--appointment .btn__icon {
+    width: 17px;
+    height: 17px;
+  }
+
+  .btn--appointment .btn__icon svg {
+    width: 7px;
+    height: 7px;
+  }
+}
+
+@media (max-width: 500px) {
+    .reels {
+      padding-left: 12px;
+      padding-right: 12px;
+    }
+
+    .reels__panel {
+      padding: 16px 10px 22px;
+      gap: 14px;
+      border-radius: 18px;
+    }
+
+    .reels__title {
+      font-size: 18px;
+    }
+
+    .reels__text {
+      font-size: 9px;
+    }
+
+    .reels__video-card {
+      width: 286px;
+      height:489px;
+      border-radius: 18px;
+    }
+
+    .reels__video-card img {
+      aspect-ratio: 272 / 500;
+    }
+
+    .btn--ghost {
+      min-width: 89px;
+      min-height: 22px;
+      padding: 2px 3px 2px 12px;
+      font-size: 5px;
+    }
+
+    .reels__cta--mobile {
+      min-width: 118px;
+      height: 30px;
+      margin-top: 6px;
+    }
+
+    .reels__cta--mobile span{
+      font-size:8px;
+    }
+
+    .btn--ghost .btn__icon {
+      width: 17px;
+      height: 17px;
+    }
+
+    .btn--ghost .btn__icon svg {
+      width: 6px;
+      height: 6px;
+    }
+   
+    .play-btn--banner{
+      width:24px;
+      height:24px;
+    }
+    .play-btn--banner svg{
+      width:7px;
+      height:8px;
+    }
+    .appointment__content {
+        top: 15.2%;
+        left: 54.8%;
+        width: 40.5%;
+        max-width: 156px;
+    }
+    .appointment__logo
+    {
+      margin-bottom:0px;
+    }
+    .appointment__tagline
+    {
+      margin-bottom:5px;
+    }
+    .appointment__desc {
+     font-size:4.45px;
+     margin-bottom:7px
+    }
+    .btn--appointment {
+        width:82px;
+        height:20px;
+    }
+    .btn--appointment > span
+    {
+      font-size:5px
+    }
+}
